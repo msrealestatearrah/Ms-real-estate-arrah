@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M/S M.S. Real Estate | Land & Building Construction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    
+    body {
+      background: linear-gradient(180deg, #eff6ff 0%, #fefce8 50%, #f0fdf4 100%);
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    /* Vibrant Royal Blue & Teal Hero Banner */
+    header {
+      background: linear-gradient(135deg, rgba(29, 78, 216, 0.92) 0%, rgba(13, 148, 136, 0.88) 100%),
+                  url('https://unsplash.com') center/cover no-repeat;
+      color: #fff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+      border-bottom: 5px solid #f59e0b;
+    }
+    header h1 {
+      font-size: 2.3rem;
+      margin-bottom: 0.6rem;
+      color: #fde047;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+      letter-spacing: 0.5px;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #f8fafc;
+      max-width: 660px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #16a34a;
+      color: #fff;
+      padding: 0.8rem 1.6rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      margin: 0.3rem;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+      transition: transform 0.15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-secondary { background: #2563eb; border: 1px solid #93c5fd; }
+
+    .container { max-width: 1040px; margin: 2.5rem auto; padding: 0 1.25rem; }
+    
+    .section-title {
+      font-size: 1.6rem;
+      margin-bottom: 1.25rem;
+      color: #1e3a8a;
+      border-left: 5px solid #f59e0b;
+      padding-left: 0.75rem;
+    }
+
+    /* Colorful Service Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .service-card {
+      border-radius: 10px;
+      padding: 1.6rem;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+      border-top: 5px solid #0284c7;
+    }
+    .card-blue { background: #e0f2fe; border-top-color: #0284c7; }
+    .card-blue h3 { color: #0369a1; margin-bottom: 0.5rem; font-size: 1.2rem; }
+    
+    .card-amber { background: #fef3c7; border-top-color: #f59e0b; }
+    .card-amber h3 { color: #b45309; margin-bottom: 0.5rem; font-size: 1.2rem; }
+    
+    .card-green { background: #dcfce7; border-top-color: #16a34a; }
+    .card-green h3 { color: #15803d; margin-bottom: 0.5rem; font-size: 1.2rem; }
+
+    /* Building Gallery Cards */
+    .project-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      border-bottom: 4px solid #cbd5e1;
+    }
+    .project-card:nth-child(1) { border-bottom-color: #0284c7; }
+    .project-card:nth-child(2) { border-bottom-color: #f59e0b; }
+    .project-card:nth-child(3) { border-bottom-color: #16a34a; }
+
+    .gallery-img { width: 100%; height: 210px; object-fit: cover; display: block; }
+    .card-body { padding: 1.4rem; }
+    .card-body h3 { color: #0f172a; margin-bottom: 0.4rem; font-size: 1.15rem; }
+
+    .tag {
+      display: inline-block;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      margin-bottom: 0.6rem;
+    }
+    .tag-blue { background: #0284c7; }
+    .tag-amber { background: #f59e0b; }
+    .tag-green { background: #16a34a; }
+
+    /* Contact & Map Box */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      background: #fffbeb;
+      padding: 1.75rem;
+      border-radius: 10px;
+      border: 2px solid #f59e0b;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+    .contact-info p { margin-bottom: 0.75rem; font-size: 1.05rem; }
+    .contact-info a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
+    .map-frame { width: 100%; height: 240px; border: 2px solid #93c5fd; border-radius: 8px; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1e3a8a;
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      margin-top: 3.5rem;
+      border-top: 4px solid #f59e0b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏢 M/S M.S. REAL ESTATE</h1>
+    <p>जमीन खरीद-बिक्री एवं सभी प्रकार के भवन निर्माण के लिए संपर्क करें।<br>Trusted Land Buying, Selling &amp; Building Construction in Dhamar, Arrah</p>
+    <a href="tel:+919204048354" class="btn btn-secondary">📞 Call Now: +91 9204048354</a>
+    <a href="https://wa.me." class="btn">💬 WhatsApp Us</a>
+  </header>
+
+  <main class="container">
+    
+    <!-- Services Section -->
+    <h2 class="section-title">Our Services</h2>
+    <div class="grid">
+      <div class="service-card card-blue">
+        <h3>Land Buying &amp; Selling</h3>
+        <p>Verified residential plots, commercial land, and agricultural properties in Dhamar, Arrah, and surrounding areas.</p>
+      </div>
+      <div class="service-card card-amber">
+        <h3>Building Construction</h3>
+        <p>Complete construction of modern houses, commercial complexes, and boundary walls with quality materials.</p>
+      </div>
+      <div class="service-card card-green">
+        <h3>Property Consultation</h3>
+        <p>Transparent legal documentation, site visits, and fair market property valuations for buyers and sellers.</p>
+      </div>
+    </div>
+
+    <!-- Buildings & Projects Photo Gallery -->
+    <h2 class="section-title">Buildings &amp; Featured Projects</h2>
+    <div class="grid">
+      <div class="project-card">
+        <img class="gallery-img" src="https://unsplash.com" alt="Modern Residential Houses" />
+        <div class="card-body">
+          <span class="tag tag-blue">Residential</span>
+          <h3>Modern Residential Houses</h3>
+          <p>Quality custom-built family homes in Dhamar &amp; Arrah from foundation to finishing.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img class="gallery-img" src="https://unsplash.com" alt="Commercial & Apartment Buildings" />
+        <div class="card-body">
+          <span class="tag tag-amber">Commercial</span>
+          <h3>Commercial &amp; Apartment Buildings</h3>
+          <p>Multi-story shops, rental buildings, and office projects built to high standards.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img class="gallery-img" src="https://unsplash.com" alt="Prime Plots & Land" />
+        <div class="card-body">
+          <span class="tag tag-green">Plots &amp; Land</span>
+          <h3>Prime Plots &amp; Land</h3>
+          <p>Clear-title residential &amp; commercial plots ready for immediate registry near Old Police Line.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact & Location Section -->
+    <h2 class="section-title">Contact &amp; Office Address</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p><strong>Proprietor:</strong> Mohan Singh</p>
+        <p><strong>Office Address:</strong> Old Police Line, Dhamar, Arrah, Bihar</p>
+        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919204048354">+91 9204048354</a></p>
+        <p><strong>Email:</strong> <a href="mailto:msrealestate.arrah@gmail.com">msrealestate.arrah@gmail.com</a></p>
+        <p><strong>Timings:</strong> 10:00 AM – 7:00 PM (Monday – Sunday)</p>
+      </div>
+      <div>
+        <iframe
+          class="map-frame"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://google.com">
+        </iframe>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 M/S M.S. Real Estate. All Rights Reserved. Built with GitHub Pages.
+  </footer>
+
+</body>
+</html>
